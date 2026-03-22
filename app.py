@@ -64,7 +64,7 @@ col1, col2, col3 = st.columns([1, 2, 1])
 
 with col2:
     # ปุ่มกดทูโทนที่เราแต่งไว้ใน CSS
-    if st.button('🐱 ขอรูปแมวหน่อย!🚀'):
+    if st.button('ขอรูปแมวหน่อยจั้ฟ'):
         try:
             # ดึงข้อมูลจาก API
             with st.spinner('กำลังเรียกน้อนแมว...'):
@@ -78,6 +78,6 @@ with col2:
         st.markdown("""
             <div style="background-color: rgba(255,255,255,0.2); padding: 20px; border-radius: 10px; text-align: center; color: white;">
                 <h3>✨ ยินดีต้อนรับสู่จักรวาลแมวจากทั่วโลก ✨</h3>
-                <p>กดปุ่มด้านบนเพื่อสุ่มแมวสุดน่ารักได้เลยจ้า</p>
+                <p>กดปุ่มด้านบนเพื่อสุ่มแมวสุดน่ารักได้เลยจั้ฟ</p>
             </div>
             """, unsafe_allow_html=True)
